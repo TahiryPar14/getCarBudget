@@ -3,8 +3,6 @@ import { Component } from '@angular/core';
 @Component({
   selector: 'app-root',
   templateUrl: './app.component.html',
-  styleUrl: './app.component.css'
+  styleUrls: ['./app.component.css']  // ← pluriel obligatoire
 })
-export class AppComponent {
-  title = 'getcar';
-}
+export class AppComponent { }
